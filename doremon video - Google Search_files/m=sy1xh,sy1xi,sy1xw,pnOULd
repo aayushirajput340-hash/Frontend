@@ -1,0 +1,13 @@
+loaded_h_0((function(_){var window=this;
+_.jAe=function(){return _.en("center_col")};
+_.kAe=function(){return _.CLa("rcnt")};_.lAe=function(){return _.kAe()||_.jAe()};
+var bCe,$Be;_.aCe=function(){return document.querySelector("[jsname=xcvsnc]")?document.querySelector("[jsname=xcvsnc]"):_.Hdb?document.querySelector("[data-st-tgt=fb"):_.dn($Be)};_.cCe=function(a,b){var c=_.aCe();c?bCe(c,a,b):_.kAe()&&_.Gg(_.jn("rfiSsc"),d=>{bCe(d,a,b,!0)})};
+bCe=function(a,b,c,d=!1){a=_.fn("A",a);for(let f of a){if(d&&(f.classList.contains("zItAnd")&&!f.classList.contains("FOU1zf")||f.classList.contains("nPDzT")&&!f.classList.contains("LatpMc")))break;if(a=f.getAttribute("href"))if(a.startsWith("/url")&&b==="q"){var e=_.Id(a,"q");if(!e)continue;e=_.Jd(e,b,c);f.setAttribute("href",_.Jd(a,"q",e))}else f.setAttribute("href",_.Jd(a,b,c))}};$Be=_.kAe()?"pTwnEc":"hdtb-sc";
+_.w("pnOULd");
+_.Dg(_.w4a,class extends _.Ir{static Sa(){return{service:{navigation:_.Gy,XXa:_.FBu}}}constructor(a){super();this.Vb=a.service.navigation;this.XXa=a.service.XXa}updateLinks(a){_.cCe("q",a)}navigateTo(a,b=!1){this.Vb.navigateTo(a,b)}hideMobileModeSelector(){if(!_.kAe()){var a=_.aCe();a&&(a.style.display="none")}}showMobileModeSelector(){if(!_.kAe()){var a=_.aCe();a&&(a.style.display="")}}updateSrpSuggestionGroup(){}updateMagiStateParams(a){this.XXa.updateMagiStateParams({i3:a})}fetch(a,b){return _.yuc(a,
+{urlParams:b})}triggerVeSurvey(a){a=_.ZQg(new _.FQ,_.WQg(new _.XQg,a));_.xh(document,"ZUAQIc",{Vy:a})}});
+
+
+_.x();
+}));
+// Google Inc.
